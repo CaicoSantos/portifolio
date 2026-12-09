@@ -1,0 +1,84 @@
+@media (max-width: 900px) {
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .hero {
+        padding: 52px 0 48px;
+    }
+
+    .steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .road-list,
+    .skills {
+        grid-template-columns: 1fr;
+    }
+
+    .about-grid,
+    .contact-box {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-box {
+        padding: 28px 22px;
+    }
+
+    .project {
+        padding: 24px 20px;
+    }
+}
+
+@media (max-width: 720px) {
+    nav.links {
+        display: none;
+        position: absolute;
+        top: 64px;
+        left: 0;
+        right: 0;
+        background: var(--bg-soft);
+        border-bottom: 1px solid var(--line);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 10px 16px 16px;
+        gap: 2px;
+    }
+
+    nav.links.open {
+        display: flex;
+    }
+
+    nav.links a {
+        width: 100%;
+    }
+
+    nav.links a.cta {
+        margin-left: 0;
+        margin-top: 8px;
+        justify-content: center;
+    }
+
+    .menu-btn {
+        display: inline-flex;
+    }
+
+    .section {
+        padding: 48px 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .status-dot {
+        animation: none;
+    }
+
+    * {
+        transition: none !important;
+    }
+}
