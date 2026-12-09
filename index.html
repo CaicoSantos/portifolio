@@ -85,7 +85,7 @@
                         </a>
                     </div>
                     <div class="hero-meta">
-                        <span><span class="mono">2</span> projetos construídos</span>
+                        <span><span class="mono">3</span> projetos construídos</span>
                         <span><span class="mono">3</span> em desenvolvimento</span>
                         <span>Foco: <span class="mono">IA aplicada + automação</span></span>
                     </div>
@@ -144,7 +144,8 @@
             <div class="wrap">
                 <nav class="explore" aria-label="Explorar o portfólio">
                     <a href="#projetos" data-page-link="projetos"><small>01 — página</small><b>Projetos
-                            →</b><span>Agente de NOC com IA e Agente de Vagas, com links e detalhes.</span></a>
+                            →</b><span>Agente de NOC com IA, Painel de Incidentes NOC e Agente de Vagas, com links e
+                            detalhes.</span></a>
                     <a href="#habilidades" data-page-link="habilidades"><small>02 — página</small><b>Habilidades
                             →</b><span>Automação, IA, dados e desenvolvimento.</span></a>
                     <a href="#sobre" data-page-link="sobre"><small>03 — página</small><b>Sobre mim →</b><span>Minha base
@@ -169,14 +170,13 @@
                     <article class="project">
                         <div class="project-top">
                             <span class="tag num">projeto_01</span>
-                            <span class="tag on">● painel no ar</span>
+                            <span class="tag on">● funcionando</span>
                             <span class="tag">AIOps</span>
                         </div>
                         <h3>Agente de NOC com IA (AIOps)</h3>
                         <p class="desc">Um agente que recebe alertas de incidentes, usa IA para <strong>classificar a
                                 severidade, sugerir a causa provável e indicar o próximo passo</strong>, salva tudo no
-                            Supabase e avisa a equipe no Telegram com a mensagem já formatada. O painel web mostra os
-                            KPIs da operação em tempo real a partir da mesma base.</p>
+                            Supabase e avisa a equipe no Telegram com a mensagem já formatada.</p>
                         <div class="steps">
                             <div class="step"><span class="n">passo 1</span><b>Webhook</b><small>Alerta chega por POST
                                     no n8n.</small></div>
@@ -198,7 +198,48 @@
                         <div class="stack">
                             <span class="chip">n8n</span><span class="chip">Webhook</span><span class="chip">Google
                                 Gemini</span><span class="chip">Supabase</span><span class="chip">SQL</span><span
-                                class="chip">Telegram API</span><span class="chip">HTML/CSS/JS</span>
+                                class="chip">Telegram API</span>
+                        </div>
+                        <div class="project-actions">
+                            <a class="btn btn-primary btn-small" href="https://github.com/CaicoSantos/Agente-de-NOC"
+                                target="_blank" rel="noopener noreferrer">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <line x1="6" y1="3" x2="6" y2="15" />
+                                    <circle cx="18" cy="6" r="3" />
+                                    <circle cx="6" cy="18" r="3" />
+                                    <path d="M18 9a9 9 0 0 1-9 9" />
+                                </svg>
+                                Repositório do agente
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M7 17 17 7" />
+                                    <path d="M7 7h10v10" />
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Painel NOC -->
+                    <article class="project">
+                        <div class="project-top">
+                            <span class="tag num">projeto_02</span>
+                            <span class="tag on">● no ar</span>
+                            <span class="tag">Painel web</span>
+                        </div>
+                        <h3>Painel de Incidentes NOC</h3>
+                        <p class="desc">Painel web com <strong>KPIs da operação, gráficos por severidade e categoria e
+                                tabela com filtros</strong> dos 30 incidentes registrados (INC-001 a INC-030). Mostra o
+                            MTTR de <strong>2,07h</strong> e <strong>96,2% dos incidentes dentro do SLA</strong>, para
+                            acompanhar a operação de NOC de forma visual e rápida.</p>
+                        <div class="kpis">
+                            <div class="kpi"><b>30</b><span>incidentes — INC-001 a INC-030</span></div>
+                            <div class="kpi"><b>2,07<em> h</em></b><span>MTTR médio</span></div>
+                            <div class="kpi"><b>96,2<em> %</em></b><span>dentro do SLA</span></div>
+                        </div>
+                        <div class="stack">
+                            <span class="chip">HTML</span><span class="chip">CSS</span><span
+                                class="chip">JavaScript</span>
                         </div>
                         <div class="project-actions">
                             <a class="btn btn-primary btn-small" href="https://caicosantos.github.io/painel-noc-caico/"
@@ -226,29 +267,13 @@
                                     <path d="M7 7h10v10" />
                                 </svg>
                             </a>
-                            <a class="btn btn-ghost btn-small" href="https://github.com/CaicoSantos/Agente-de-NOC"
-                                target="_blank" rel="noopener noreferrer">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <line x1="6" y1="3" x2="6" y2="15" />
-                                    <circle cx="18" cy="6" r="3" />
-                                    <circle cx="6" cy="18" r="3" />
-                                    <path d="M18 9a9 9 0 0 1-9 9" />
-                                </svg>
-                                Repositório do agente
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                    stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M7 17 17 7" />
-                                    <path d="M7 7h10v10" />
-                                </svg>
-                            </a>
                         </div>
                     </article>
 
                     <!-- Vagas -->
                     <article class="project">
                         <div class="project-top">
-                            <span class="tag num">projeto_02</span>
+                            <span class="tag num">projeto_03</span>
                             <span class="tag on">● funcionando</span>
                             <span class="tag">Automação de vagas</span>
                         </div>
@@ -300,18 +325,18 @@
                     <p>A fila que estou seguindo, um projeto por vez:</p>
                     <div class="road-list">
                         <div class="road-item">
-                            <div class="rn"><span>projeto_03</span><span class="soon">em breve</span></div>
+                            <div class="rn"><span>projeto_04</span><span class="soon">em breve</span></div>
                             <b>Atendente de WhatsApp com RAG</b>
                             <p>Atendimento no WhatsApp que responde a partir de uma base de conhecimento, usando RAG.
                             </p>
                         </div>
                         <div class="road-item">
-                            <div class="rn"><span>projeto_04</span><span class="soon">em breve</span></div>
+                            <div class="rn"><span>projeto_05</span><span class="soon">em breve</span></div>
                             <b>Chatbot RAG com Supabase</b>
                             <p>Chat que responde perguntas consultando documentos guardados no Supabase.</p>
                         </div>
                         <div class="road-item">
-                            <div class="rn"><span>projeto_05</span><span class="soon">em breve</span></div>
+                            <div class="rn"><span>projeto_06</span><span class="soon">em breve</span></div>
                             <b>Agente multi-tarefas com memória</b>
                             <p>Agente capaz de executar várias tarefas lembrando do contexto das conversas.</p>
                         </div>
