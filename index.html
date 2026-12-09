@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description"
+        content="Portfólio de Caico Santos — Analista de Automação e IA Júnior. Projetos com n8n, Supabase, Google Gemini e APIs." />
+    <link rel="icon" href="data:," />
+    <title>Portfólio Caico Santos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="src/css/style.css">
+</head>
+
+<body>
+
+    <header class="nav">
+        <div class="wrap nav-inner">
+            <a class="brand" href="#inicio">Caico<span>.</span>Santos</a>
+            <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false"
+                aria-controls="navLinks">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round">
+                    <line x1="4" y1="7" x2="20" y2="7" />
+                    <line x1="4" y1="12" x2="20" y2="12" />
+                    <line x1="4" y1="17" x2="20" y2="17" />
+                </svg>
+            </button>
+            <nav class="links" id="navLinks" aria-label="Navegação principal">
+                <a href="#projetos">Projetos</a>
+                <a href="#habilidades">Habilidades</a>
+                <a href="#sobre">Sobre mim</a>
+                <a href="#contato">Contato</a>
+                <a class="cta" href="#projetos">Ver projetos</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ===== Início ===== -->
+        <section class="hero" id="inicio">
+            <div class="wrap hero-grid">
+                <div>
+                    <span class="status-pill"><span class="status-dot" aria-hidden="true"></span> Buscando oportunidade
+                        júnior em IA e automação</span>
+                    <h1>Caico <span class="accent">Santos</span></h1>
+                    <p class="role">Analista de Automação e IA Júnior | n8n, Supabase e APIs</p>
+                    <p class="lead">Construo <strong>agentes e automações com IA</strong> na prática: fluxos no n8n,
+                        dados no Supabase e modelos como o Google Gemini conectados por APIs REST. Aprendo construindo —
+                        cada projeto aqui nasceu de um problema real, foi testado de ponta a ponta e está documentado.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#projetos">
+                            Ver projetos
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 5v14" />
+                                <path d="m19 12-7 7-7-7" />
+                            </svg>
+                        </a>
+                        <a class="btn btn-ghost" href="https://linkedin.com/in/caíco-santos/" target="_blank"
+                            rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z" />
+                            </svg>
+                            LinkedIn
+                        </a>
+                        <a class="btn btn-ghost" href="https://github.com/CaicoSantos" target="_blank"
+                            rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="6" y1="3" x2="6" y2="15" />
+                                <circle cx="18" cy="6" r="3" />
+                                <circle cx="6" cy="18" r="3" />
+                                <path d="M18 9a9 9 0 0 1-9 9" />
+                            </svg>
+                            GitHub
+                        </a>
+                    </div>
+                    <div class="hero-meta">
+                        <span><span class="mono">2</span> projetos construídos</span>
+                        <span><span class="mono">3</span> em desenvolvimento</span>
+                        <span>Foco: <span class="mono">IA aplicada + automação</span></span>
+                    </div>
+                </div>
+
+                <div class="flow-card" aria-label="Fluxo do projeto Agente de NOC com IA">
+                    <div class="flow-head">
+                        <span class="t">// fluxo — agente-noc-ia</span>
+                        <span class="live">● NO AR</span>
+                    </div>
+                    <ol class="flow">
+                        <li>
+                            <span class="node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+                                    <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+                                </svg></span>
+                            <div><b>Webhook no n8n</b><small>Recebe o alerta de incidente via POST, a qualquer
+                                    hora.</small></div>
+                        </li>
+                        <li>
+                            <span class="node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z" />
+                                    <path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15z" />
+                                </svg></span>
+                            <div><b>Google Gemini classifica</b><small>Define a severidade, sugere a causa provável e o
+                                    próximo passo.</small></div>
+                        </li>
+                        <li>
+                            <span class="node green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <ellipse cx="12" cy="5" rx="9" ry="3" />
+                                    <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+                                    <path d="M3 12a9 3 0 0 0 18 0" />
+                                </svg></span>
+                            <div><b>Supabase salva</b><small>Incidente registrado na tabela public.incidentes.</small>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="node green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="m22 2-7 20-4-9-9-4 20-7z" />
+                                    <path d="M22 2 11 13" />
+                                </svg></span>
+                            <div><b>Telegram avisa</b><small>Notificação formatada chega na hora para quem está de
+                                    plantão.</small></div>
+                        </li>
+                    </ol>
+                    <div class="flow-log" aria-hidden="true">
+                        <span class="cy">POST</span> /aiops-alerta → <span class="ok">200 OK</span><br />
+                        gemini → severidade: <span class="ok">alta</span> · <span class="ok">salvo ✓</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Projetos ===== -->
+        <section class="section" id="projetos">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>Projetos em <span class="accent">destaque</span></h2>
+                    <p>Projetos reais, construídos passo a passo para resolver problemas de verdade — com automação, IA
+                        e dados.</p>
+                </div>
+
+                <div class="projects">
+                    <!-- AIOps -->
+                    <article class="project">
+                        <div class="project-top">
+                            <span class="tag num">projeto_01</span>
+                            <span class="tag on">● painel no ar</span>
+                            <span class="tag">AIOps</span>
+                        </div>
+                        <h3>Agente de NOC com IA (AIOps)</h3>
+                        <p class="desc">Um agente que recebe alertas de incidentes, usa IA para <strong>classificar a
+                                severidade, sugerir a causa provável e indicar o próximo passo</strong>, salva tudo no
+                            Supabase e avisa a equipe no Telegram com a mensagem já formatada. O painel web mostra os
+                            KPIs da operação em tempo real a partir da mesma base.</p>
+                        <div class="steps">
+                            <div class="step"><span class="n">passo 1</span><b>Webhook</b><small>Alerta chega por POST
+                                    no n8n.</small></div>
+                            <div class="step"><span class="n">passo 2</span><b>Gemini</b><small>Classifica e sugere
+                                    causa e ação.</small></div>
+                            <div class="step"><span class="n">passo 3</span><b>Supabase</b><small>Salva em
+                                    public.incidentes.</small></div>
+                            <div class="step"><span class="n">passo 4</span><b>Telegram</b><small>Avisa a equipe,
+                                    formatado em HTML.</small></div>
+                        </div>
+                        <div class="kpis">
+                            <div class="kpi"><b><span data-count="30" data-decimals="0">30</span></b><span>incidentes na
+                                    base</span></div>
+                            <div class="kpi"><b><span data-count="2.07" data-decimals="2">2,07</span><em>
+                                        h</em></b><span>MTTR médio</span></div>
+                            <div class="kpi"><b><span data-count="96.2" data-decimals="1">96,2</span><em>
+                                        %</em></b><span>dentro do SLA</span></div>
+                        </div>
+                        <div class="stack">
+                            <span class="chip">n8n</span><span class="chip">Webhook</span><span class="chip">Google
+                                Gemini</span><span class="chip">Supabase</span><span class="chip">SQL</span><span
+                                class="chip">Telegram API</span><span class="chip">HTML/CSS/JS</span>
+                        </div>
+                        <div class="project-actions">
+                            <a class="btn btn-primary btn-small" href="https://caicosantos.github.io/painel-noc-caico/"
+                                target="_blank" rel="noopener noreferrer">
+                                Ver painel no ar
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M7 17 17 7" />
+                                    <path d="M7 7h10v10" />
+                                </svg>
+                            </a>
+                            <a class="btn btn-ghost btn-small" href="https://github.com/CaicoSantos/painel-noc-caico"
+                                target="_blank" rel="noopener noreferrer">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <line x1="6" y1="3" x2="6" y2="15" />
+                                    <circle cx="18" cy="6" r="3" />
+                                    <circle cx="6" cy="18" r="3" />
+                                    <path d="M18 9a9 9 0 0 1-9 9" />
+                                </svg>
+                                Repositório
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Vagas -->
+                    <article class="project">
+                        <div class="project-top">
+                            <span class="tag num">projeto_02</span>
+                            <span class="tag on">● funcionando</span>
+                            <span class="tag">Automação de vagas</span>
+                        </div>
+                        <h3>Agente de Vagas do LinkedIn</h3>
+                        <p class="desc">Em vez de ler dezenas de e-mails de alerta, o agente faz isso por mim: lê os
+                            alertas de vagas do LinkedIn que chegam no Gmail, o Gemini <strong>extrai os dados de cada
+                                vaga e dá uma nota de 0 a 100</strong> com o motivo, e tudo fica salvo e organizado no
+                            Supabase para eu revisar só o que vale a pena.</p>
+                        <div class="steps">
+                            <div class="step"><span class="n">passo 1</span><b>Gmail API</b><small>Busca os e-mails de
+                                    alerta do LinkedIn.</small></div>
+                            <div class="step"><span class="n">passo 2</span><b>Loop no n8n</b><small>Processa uma vaga
+                                    por vez, sem estourar limite da API.</small></div>
+                            <div class="step"><span class="n">passo 3</span><b>Gemini</b><small>Extrai título, empresa,
+                                    local e salário; pontua de 0 a 100.</small></div>
+                            <div class="step"><span class="n">passo 4</span><b>Supabase</b><small>Salva na tabela vagas,
+                                    pronta para consulta.</small></div>
+                        </div>
+                        <div class="stack">
+                            <span class="chip">n8n</span><span class="chip">Gmail API</span><span class="chip">Google
+                                Gemini</span><span class="chip">Supabase</span><span class="chip">JSON</span><span
+                                class="chip">APIs REST</span>
+                        </div>
+                        <div class="project-actions">
+                            <span class="repo-note">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M12 6v6l4 2" />
+                                </svg>
+                                Repositório em preparação — em breve no meu GitHub.
+                            </span>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Roadmap -->
+                <div class="roadmap">
+                    <h3>Próximos projetos</h3>
+                    <p>A fila que estou seguindo, um projeto por vez:</p>
+                    <div class="road-list">
+                        <div class="road-item">
+                            <div class="rn"><span>projeto_03</span><span class="soon">em breve</span></div>
+                            <b>Atendente de WhatsApp com RAG</b>
+                            <p>Atendimento no WhatsApp que responde a partir de uma base de conhecimento, usando RAG.
+                            </p>
+                        </div>
+                        <div class="road-item">
+                            <div class="rn"><span>projeto_04</span><span class="soon">em breve</span></div>
+                            <b>Chatbot RAG com Supabase</b>
+                            <p>Chat que responde perguntas consultando documentos guardados no Supabase.</p>
+                        </div>
+                        <div class="road-item">
+                            <div class="rn"><span>projeto_05</span><span class="soon">em breve</span></div>
+                            <b>Agente multi-tarefas com memória</b>
+                            <p>Agente capaz de executar várias tarefas lembrando do contexto das conversas.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Habilidades ===== -->
+        <section class="section" id="habilidades" style="padding-top: 8px;">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>Habilidades <span class="accent">técnicas</span></h2>
+                    <p>A stack que uso nos projetos — aprendida e aplicada construindo, não só estudando.</p>
+                </div>
+                <div class="skills">
+                    <div class="skill-group">
+                        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="3" width="6" height="6" rx="1.5" />
+                                <rect x="15" y="15" width="6" height="6" rx="1.5" />
+                                <path d="M9 6h6a3 3 0 0 1 3 3v6" />
+                                <circle cx="6" cy="18" r="3" />
+                            </svg></span>
+                        <h3>Automação e IA</h3>
+                        <p>Fluxos de automação de ponta a ponta e IA aplicada: classificação, extração de dados e
+                            pontuação com modelos generativos.</p>
+                        <div class="stack">
+                            <span class="chip">n8n</span><span class="chip">Google Gemini</span><span class="chip">APIs
+                                REST</span><span class="chip">Webhooks</span><span class="chip">JSON</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <span class="icon green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <ellipse cx="12" cy="5" rx="9" ry="3" />
+                                <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+                                <path d="M3 12a9 3 0 0 0 18 0" />
+                            </svg></span>
+                        <h3>Dados</h3>
+                        <p>Modelagem simples e bem feita: tabelas, consultas e organização dos dados que os agentes
+                            geram.</p>
+                        <div class="stack">
+                            <span class="chip">Supabase</span><span class="chip">SQL</span><span
+                                class="chip">PostgreSQL</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="m16 18 6-6-6-6" />
+                                <path d="m8 6-6 6 6 6" />
+                            </svg></span>
+                        <h3>Desenvolvimento</h3>
+                        <p>Interfaces web para dar vida aos projetos e versionamento de tudo que construo.</p>
+                        <div class="stack">
+                            <span class="chip">JavaScript</span><span class="chip">HTML</span><span
+                                class="chip">CSS</span><span class="chip">Python (básico)</span><span class="chip">Git e
+                                GitHub</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Sobre ===== -->
+        <section class="section" id="sobre" style="padding-top: 8px;">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>Sobre <span class="accent">mim</span></h2>
+                </div>
+                <div class="about-grid">
+                    <div>
+                        <p>Minha base é a operação: trabalho com <strong>monitoramento de redes e NOC</strong>,
+                            acompanhando incidentes, SLA e causa raiz no dia a dia, com <strong>Zabbix, Grafana e
+                                Linux</strong>. É dessa vivência que vem meu jeito de construir: direto, prático e
+                            pensando sempre no que acontece quando algo sai do ar às 3h da manhã.</p>
+                        <p>Agora estou direcionando essa experiência para <strong>IA e automação</strong>. Em vez de só
+                            estudar teoria, escolhi aprender construindo projetos reais — um agente que triagem vagas
+                            por mim, outro que classifica alertas de NOC com IA — documentando cada passo no GitHub e no
+                            LinkedIn.</p>
+                        <p>Estou em busca da minha <strong>primeira oportunidade júnior em IA e automação</strong>, para
+                            somar essa cabeça de operação com automação inteligente em um time de verdade.</p>
+                    </div>
+                    <aside class="base-card">
+                        <h3>Minha base de operação</h3>
+                        <ul>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                                </svg>
+                                <span><b>Monitoramento</b> — Zabbix e Grafana no acompanhamento de redes e
+                                    serviços.</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="m4 17 6-6-6-6" />
+                                    <path d="M12 19h8" />
+                                </svg>
+                                <span><b>Linux</b> — ambiente de trabalho e de troubleshooting no dia a dia.</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M12 6v6l4 2" />
+                                </svg>
+                                <span><b>Operação NOC</b> — incidentes, SLA, escalonamento e causa raiz.</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z" />
+                                </svg>
+                                <span><b>Agora</b> — aplicando IA e automação sobre essa base, projeto a projeto.</span>
+                            </li>
+                        </ul>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Contato ===== -->
+        <section class="section" id="contato" style="padding-top: 8px;">
+            <div class="wrap">
+                <div class="contact-box">
+                    <div>
+                        <h2>Vamos <span class="accent">conversar?</span></h2>
+                        <p>Quer trocar uma ideia sobre IA, automação ou sobre os projetos? Me chama no LinkedIn. E para
+                            acompanhar o código e a evolução de cada projeto, é só seguir no GitHub.</p>
+                    </div>
+                    <div class="contact-links">
+                        <a class="contact-link" href="https://linkedin.com/in/caíco-santos/" target="_blank"
+                            rel="noopener noreferrer">
+                            <span class="cl-icon"><svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z" />
+                                </svg></span>
+                            <span><b>LinkedIn</b><small>linkedin.com/in/caíco-santos</small></span>
+                            <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M7 17 17 7" />
+                                <path d="M7 7h10v10" />
+                            </svg>
+                        </a>
+                        <a class="contact-link" href="https://github.com/CaicoSantos" target="_blank"
+                            rel="noopener noreferrer">
+                            <span class="cl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <line x1="6" y1="3" x2="6" y2="15" />
+                                    <circle cx="18" cy="6" r="3" />
+                                    <circle cx="6" cy="18" r="3" />
+                                    <path d="M18 9a9 9 0 0 1-9 9" />
+                                </svg></span>
+                            <span><b>GitHub</b><small>github.com/CaicoSantos</small></span>
+                            <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M7 17 17 7" />
+                                <path d="M7 7h10v10" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap footer-inner">
+            <span>© <span id="year">2026</span> Caico Santos — construído com HTML, CSS e JavaScript.</span>
+            <span class="f-links">
+                <a href="https://linkedin.com/in/caíco-santos/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com/CaicoSantos" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="#inicio">Voltar ao topo</a>
+            </span>
+        </div>
+    </footer>
+
+    <script src="src/js/script.js"></script>
+</body>
+
+</html>
