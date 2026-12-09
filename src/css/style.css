@@ -1,17 +1,17 @@
 :root {
-    --bg: #0a0e13;
-    --bg-soft: #0d1319;
-    --panel: #111922;
-    --panel-2: #0f1620;
-    --line: #1e2a38;
-    --line-soft: #18222e;
-    --text: #e8eef4;
-    --muted: #9db0c1;
-    --faint: #64798d;
-    --cyan: #22d3ee;
-    --cyan-dark: #0e7490;
-    --green: #34d399;
-    --amber: #fbbf24;
+    --bg: #000000;
+    --bg-soft: #0b0714;
+    --panel: #140e22;
+    --panel-2: #0e0919;
+    --line: #2e2145;
+    --line-soft: #231839;
+    --text: #ffffff;
+    --muted: #d3c8e8;
+    --faint: #a293c4;
+    --cyan: #7f00ff;
+    --cyan-dark: #7f00ff;
+    --green: #7f00ff;
+    --amber: #c77dff;
     --radius: 16px;
     --bottom-padding: 0px;
 }
@@ -33,13 +33,13 @@ body {
     line-height: 1.6;
     padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
     background-image:
-        linear-gradient(rgba(34, 211, 238, 0.035) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(34, 211, 238, 0.035) 1px, transparent 1px);
+        linear-gradient(rgba(127, 0, 255, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(127, 0, 255, 0.035) 1px, transparent 1px);
     background-size: 44px 44px;
 }
 
 ::selection {
-    background: rgba(34, 211, 238, .28);
+    background: rgba(127, 0, 255, .28);
 }
 
 a {
@@ -97,7 +97,7 @@ nav.links a.active {
 }
 
 nav.links a.cta.active {
-    color: #06222b;
+    color: #ffffff;
     background: var(--cyan);
     box-shadow: none;
 }
@@ -175,7 +175,7 @@ header.nav {
     position: sticky;
     top: 0;
     z-index: 50;
-    background: rgba(10, 14, 19, .88);
+    background: rgba(0, 0, 0, .88);
     backdrop-filter: blur(10px);
     border-bottom: 1px solid var(--line-soft);
 }
@@ -226,15 +226,15 @@ nav.links a:hover {
 }
 
 nav.links a.cta {
-    color: #06222b;
+    color: #ffffff;
     background: var(--cyan);
     font-weight: 600;
     margin-left: 8px;
 }
 
 nav.links a.cta:hover {
-    background: #67e8f9;
-    color: #06222b;
+    background: #9d4dff;
+    color: #ffffff;
 }
 
 .menu-btn {
@@ -289,21 +289,21 @@ nav.links a.cta:hover {
     height: 8px;
     border-radius: 50%;
     background: var(--green);
-    box-shadow: 0 0 0 0 rgba(52, 211, 153, .5);
+    box-shadow: 0 0 0 0 rgba(127, 0, 255, .5);
     animation: pulse 2.4s infinite;
 }
 
 @keyframes pulse {
     0% {
-        box-shadow: 0 0 0 0 rgba(52, 211, 153, .45);
+        box-shadow: 0 0 0 0 rgba(127, 0, 255, .45);
     }
 
     70% {
-        box-shadow: 0 0 0 8px rgba(52, 211, 153, 0);
+        box-shadow: 0 0 0 8px rgba(127, 0, 255, 0);
     }
 
     100% {
-        box-shadow: 0 0 0 0 rgba(52, 211, 153, 0);
+        box-shadow: 0 0 0 0 rgba(127, 0, 255, 0);
     }
 }
 
@@ -365,11 +365,11 @@ nav.links a.cta:hover {
 
 .btn-primary {
     background: var(--cyan);
-    color: #06222b;
+    color: #ffffff;
 }
 
 .btn-primary:hover {
-    background: #67e8f9;
+    background: #9d4dff;
 }
 
 .btn-ghost {
@@ -427,7 +427,7 @@ nav.links a.cta:hover {
     font-family: "JetBrains Mono", monospace;
     font-size: .72rem;
     color: var(--green);
-    border: 1px solid rgba(52, 211, 153, .35);
+    border: 1px solid rgba(127, 0, 255, .35);
     padding: 3px 9px;
     border-radius: 999px;
 }
@@ -497,7 +497,7 @@ nav.links a.cta:hover {
 
 .flow-log {
     margin-top: 18px;
-    background: #070b0f;
+    background: #05030a;
     border: 1px solid var(--line-soft);
     border-radius: 10px;
     padding: 13px 15px;
@@ -558,7 +558,7 @@ nav.links a.cta:hover {
 }
 
 .project:hover {
-    border-color: #2b4258;
+    border-color: #7f00ff;
 }
 
 .project-top {
@@ -582,12 +582,12 @@ nav.links a.cta:hover {
 
 .tag.on {
     color: var(--green);
-    border-color: rgba(52, 211, 153, .4);
+    border-color: rgba(127, 0, 255, .4);
 }
 
 .tag.num {
     color: var(--cyan);
-    border-color: rgba(34, 211, 238, .35);
+    border-color: rgba(127, 0, 255, .35);
 }
 
 .project h3 {
@@ -752,10 +752,10 @@ nav.links a.cta:hover {
 }
 
 .road-item {
-    border: 1px dashed #2a3a4c;
+    border: 1px dashed #3b2a5e;
     border-radius: 12px;
     padding: 20px;
-    background: rgba(17, 25, 34, .5);
+    background: rgba(20, 14, 34, .5);
 }
 
 .road-item .rn {
@@ -770,7 +770,7 @@ nav.links a.cta:hover {
 
 .road-item .soon {
     color: var(--amber);
-    border: 1px solid rgba(251, 191, 36, .35);
+    border: 1px solid rgba(127, 0, 255, .5);
     border-radius: 999px;
     padding: 2px 9px;
     font-size: .7rem;

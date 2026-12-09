@@ -8,12 +8,6 @@ Os dados são os 30 registros reais da base `public.incidentes`, no Supabase, im
 
 Painel no ar: [caicosantos.github.io/painel-noc-caico](https://caicosantos.github.io/painel-noc-caico/)
 
-## Prints
-
-Espaços reservados para as imagens do projeto. Para elas aparecerem aqui, é só subir os arquivos com esses nomes exatos na pasta `images`, na raiz do repositório. Enquanto os arquivos não forem enviados, o GitHub mostra o lugar da imagem vazio — isso é esperado, o espaço já está pronto.
-
-Antes de subir, confira que nos prints não aparece nenhuma chave, token ou senha.
-
 ### Painel no ar
 
 <img src="./src/img/portifolio.png" alt="foto-do-painel">
