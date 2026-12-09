@@ -1,4 +1,24 @@
+:root {
+    --bg: #0a0e13;
+    --bg-soft: #0d1319;
+    --panel: #111922;
+    --panel-2: #0f1620;
+    --line: #1e2a38;
+    --line-soft: #18222e;
+    --text: #e8eef4;
+    --muted: #9db0c1;
+    --faint: #64798d;
+    --cyan: #22d3ee;
+    --cyan-dark: #0e7490;
+    --green: #34d399;
+    --amber: #fbbf24;
+    --radius: 16px;
+    --bottom-padding: 0px;
+}
 
+* {
+    box-sizing: border-box;
+}
 
 html {
     scroll-behavior: smooth;
