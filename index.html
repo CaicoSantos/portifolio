@@ -21,7 +21,7 @@
 
     <header class="nav">
         <div class="wrap nav-inner">
-            <a class="brand" href="#inicio">Caico<span>.</span>Santos</a>
+            <a class="brand" href="#inicio" data-page-link="inicio">Caico<span>.</span>Santos</a>
             <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false"
                 aria-controls="navLinks">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -32,18 +32,19 @@
                 </svg>
             </button>
             <nav class="links" id="navLinks" aria-label="Navegação principal">
-                <a href="#projetos">Projetos</a>
-                <a href="#habilidades">Habilidades</a>
-                <a href="#sobre">Sobre mim</a>
-                <a href="#contato">Contato</a>
-                <a class="cta" href="#projetos">Ver projetos</a>
+                <a href="#inicio" data-page-link="inicio">Início</a>
+                <a href="#projetos" data-page-link="projetos">Projetos</a>
+                <a href="#habilidades" data-page-link="habilidades">Habilidades</a>
+                <a href="#sobre" data-page-link="sobre">Sobre mim</a>
+                <a href="#contato" data-page-link="contato">Contato</a>
+                <a class="cta" href="#projetos" data-page-link="projetos">Ver projetos</a>
             </nav>
         </div>
     </header>
 
     <main>
-        <!-- ===== Início ===== -->
-        <section class="hero" id="inicio">
+        <!-- ===== Página: Início ===== -->
+        <section class="hero page active" id="inicio" data-page="inicio" aria-label="Início">
             <div class="wrap hero-grid">
                 <div>
                     <span class="status-pill"><span class="status-dot" aria-hidden="true"></span> Buscando oportunidade
@@ -55,7 +56,7 @@
                         cada projeto aqui nasceu de um problema real, foi testado de ponta a ponta e está documentado.
                     </p>
                     <div class="hero-actions">
-                        <a class="btn btn-primary" href="#projetos">
+                        <a class="btn btn-primary" href="#projetos" data-page-link="projetos">
                             Ver projetos
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                 stroke-linecap="round" stroke-linejoin="round">
@@ -140,10 +141,22 @@
                     </div>
                 </div>
             </div>
+            <div class="wrap">
+                <nav class="explore" aria-label="Explorar o portfólio">
+                    <a href="#projetos" data-page-link="projetos"><small>01 — página</small><b>Projetos
+                            →</b><span>Agente de NOC com IA e Agente de Vagas, com links e detalhes.</span></a>
+                    <a href="#habilidades" data-page-link="habilidades"><small>02 — página</small><b>Habilidades
+                            →</b><span>Automação, IA, dados e desenvolvimento.</span></a>
+                    <a href="#sobre" data-page-link="sobre"><small>03 — página</small><b>Sobre mim →</b><span>Minha base
+                            em NOC e a transição para IA e automação.</span></a>
+                    <a href="#contato" data-page-link="contato"><small>04 — página</small><b>Contato →</b><span>LinkedIn
+                            e GitHub para conversar e acompanhar o código.</span></a>
+                </nav>
+            </div>
         </section>
 
-        <!-- ===== Projetos ===== -->
-        <section class="section" id="projetos">
+        <!-- ===== Página: Projetos ===== -->
+        <section class="section page" id="projetos" data-page="projetos" aria-label="Projetos" hidden>
             <div class="wrap">
                 <div class="section-head">
                     <h2>Projetos em <span class="accent">destaque</span></h2>
@@ -307,8 +320,8 @@
             </div>
         </section>
 
-        <!-- ===== Habilidades ===== -->
-        <section class="section" id="habilidades" style="padding-top: 8px;">
+        <!-- ===== Página: Habilidades ===== -->
+        <section class="section page" id="habilidades" data-page="habilidades" aria-label="Habilidades" hidden>
             <div class="wrap">
                 <div class="section-head">
                     <h2>Habilidades <span class="accent">técnicas</span></h2>
@@ -364,8 +377,8 @@
             </div>
         </section>
 
-        <!-- ===== Sobre ===== -->
-        <section class="section" id="sobre" style="padding-top: 8px;">
+        <!-- ===== Página: Sobre ===== -->
+        <section class="section page" id="sobre" data-page="sobre" aria-label="Sobre mim" hidden>
             <div class="wrap">
                 <div class="section-head">
                     <h2>Sobre <span class="accent">mim</span></h2>
@@ -423,8 +436,8 @@
             </div>
         </section>
 
-        <!-- ===== Contato ===== -->
-        <section class="section" id="contato" style="padding-top: 8px;">
+        <!-- ===== Página: Contato ===== -->
+        <section class="section page" id="contato" data-page="contato" aria-label="Contato" hidden>
             <div class="wrap">
                 <div class="contact-box">
                     <div>
@@ -474,7 +487,7 @@
             <span class="f-links">
                 <a href="https://linkedin.com/in/caíco-santos/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 <a href="https://github.com/CaicoSantos" target="_blank" rel="noopener noreferrer">GitHub</a>
-                <a href="#inicio">Voltar ao topo</a>
+                <a href="#inicio" data-page-link="inicio">Ir para o início</a>
             </span>
         </div>
     </footer>

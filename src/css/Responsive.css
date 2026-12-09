@@ -78,6 +78,10 @@
         animation: none;
     }
 
+    .page.active {
+        animation: none;
+    }
+
     * {
         transition: none !important;
     }
