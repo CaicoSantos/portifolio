@@ -16,7 +16,7 @@ Antes de subir, confira que nos prints não aparece nenhuma chave, token ou senh
 
 ### Painel no ar
 
-![Painel no ar] <img src="./src/img/painel.png" alt="foto-do-painel">
+![Painel no ar] <img src="./src/img/portifolio.png" alt="foto-do-painel">
 
 ## KPIs do período
 
